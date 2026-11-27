@@ -1,66 +1,72 @@
-## Hi, I am Kaiwalya! Great to see you here! 👋
+<img src="assets/hero.svg" alt="kaiwalya koparkar: ai engineer at gravitee, agent infra and security" width="100%">
 
-I am Kaiwalya Koparkar, Developer Advocate, CNCF Ambassador, GCE 🚩, and MLH Coach. I am a Full Stack Developer with experience building open-source projects. I am a tech enthusiast & an open-source advocate. I am always open to collaborating on projects and innovative/disruptive ideas. Find out more about me & feel free to connect with me here:
+[`[linkedin]`](https://www.linkedin.com/in/kaiwalyakoparkar/) [`[x]`](https://x.com/kaiwalya_) [`[blog]`](https://kaiwalyakoparkar.hashnode.dev/) [`[youtube]`](https://youtube.com/@kaiwalya_koparkar) [`[email]`](mailto:kaiwalyakoparkar@gmail.com) [`[links]`](https://link.kaiwalyakoparkar.com/) [`[ko-fi]`](https://ko-fi.com/kaiwalya)
 
-[![Linkedin Badge](https://img.shields.io/badge/-kaiwalyakoparkar-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/kaiwalyakoparkar/)](https://www.linkedin.com/in/kaiwalyakoparkar/)
-[![Instagram Badge](https://img.shields.io/badge/-kaiwalya.koparkar-purple?style=flat-square&logo=instagram&logoColor=white&link=https://instagram.com/notkaiwalya)](https://instagram.com/notkaiwalya)
-[![Hashnode Badge](https://img.shields.io/badge/-@kaiwalyakoparkar-1F51FF?style=flat-square&labelColor=1F51FF&logo=Hashnode&link=https://kaiwalyakoparkar.hashnode.dev/)](https://kaiwalyakoparkar.hashnode.dev/)
-[![Gmail Badge](https://img.shields.io/badge/-kaiwalyakoparkar@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:kaiwalyakoparkar@gmail.com)](mailto:kaiwalyakoparkar@gmail.com)
-[![Portfolio Website Badge](https://img.shields.io/badge/-Portfolio-black?style=flat-square&logo=BioLink&logoColor=white&link=https://link.kaiwalyakoparkar.com/)](https://link.kaiwalyakoparkar.com/)
-[![Youtube Badge](https://img.shields.io/badge/-Kaiwalya%20Koparkar-darkred?style=flat-square&logo=youtube&logoColor=white&link=https://youtube.com/@kaiwalya_koparkar)](https://youtube.com/@kaiwalya_koparkar)
+```
+$ cat now.md
+building   agent infra and security @ gravitee
+speaking   agents, mcp, ai gateways
+writing    kaiwalyakoparkar.hashnode.dev
+shipping   open-paw, local0
+```
 
-[![Kaiwalya's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=kaiwalyakoparkar&bg_color=0f2d3d&color=1cadfb&line=1cadfb&point=1cadfb&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+### ~/work
 
-## ⚡ Technologies
+- [`open-paw`](https://github.com/kaiwalyakoparkar/open-paw) speak to your agents
+- [`local0`](https://github.com/kaiwalyakoparkar/local0) local-first rag, escalates hard questions to the cloud behind your llm proxy
+- [`try-ai-gateway`](https://github.com/kaiwalyakoparkar/try-ai-gateway) prototype for the gravitee ai gateway
 
-### Language :
-![Java](https://img.shields.io/badge/-java-E34A86?style=flat-square&logo=openjdk)
-![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c)
-![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3)
-![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript)
-![MySQL](https://img.shields.io/badge/-MySQL-black?style=flat-square&logo=mysql)
+### ~/stack
 
-### Libraries & Framework :
+```
+ai        python  typescript  llm gateways  mcp  rag  keras  numpy  pandas
+backend   node  java  go  graphql  grpc  postgres  mongodb  redis  elasticsearch
+infra     docker  kubernetes  helm  aws  gcp  azure  github actions
+observe   grafana  influxdb  signoz  fluentd
+```
 
-![React](https://img.shields.io/badge/-React-black?style=flat-square&logo=react)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-563D7C?style=flat-square&logo=bootstrap)
-![Nodejs](https://img.shields.io/badge/-Nodejs-black?style=flat-square&logo=Node.js)
-<a href="#"><img alt="MongoDB" src ="https://img.shields.io/badge/MongoDB-%234ea94b.svg?logo=mongodb&logoColor=white"></a>
-![Redis](https://img.shields.io/badge/-Redis-black?style=flat-square&logo=Redis)
-![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=flat-square&logo=elasticsearch)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql)
-![Apollo GraphQL](https://img.shields.io/badge/-Apollo%20GraphQL-311C87?style=flat-square&logo=apollo-graphql)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql)
-<a href="#"><img alt="Keras" src="https://img.shields.io/badge/Keras%20-%23D00000.svg?logo=Keras&logoColor=white"></a>
-<a href="#"><img alt="Material Design" src="https://img.shields.io/badge/Material%20Design%20-%230081CB.svg?logo=material-design&logoColor=white"></a>
-<a href="#"><img alt="NumPy" src="https://img.shields.io/badge/Numpy%20-%23013243.svg?logo=numpy&logoColor=white"></a>
-<a href="#"><img alt="Pandas" src="https://img.shields.io/badge/Pandas%20-%23150458.svg?logo=pandas&logoColor=white"></a>
+### ~/blog --latest
 
-### DevOps & Cloud Tools:
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
 
-<a href="#"><img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-%23327FC7.svg?logo=github&logoColor=white"></a>
-<a href="#"><img alt="Heroku" src="https://img.shields.io/badge/Heroku%20-%23430098.svg?logo=heroku&logoColor=white"></a>
-![DigitalOcean](https://img.shields.io/badge/-Digital%20Ocean-darkblue?style=flat-square&logo=digitalocean)
-![Amazon AWS](https://img.shields.io/badge/Amazon%20AWS-232F3E?style=flat-square&logo=amazon-aws)
-![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-232F7E?style=flat-square&logo=microsoft-azure)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-black?style=flat-square&logo=google-cloud)
-![Docker](https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker)
-![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
-<a href="#"><img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white"></a>
-<a href="#"><img alt="Vercel" src="https://img.shields.io/badge/Vercel%20-%23000000.svg?logo=vercel&logoColor=white"></a>
+### ~/contributions
 
-## 💰 Support
-<p>
-<a href='https://ko-fi.com/O4O659E32' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://cdn.ko-fi.com/cdn/kofi4.png?v=2' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
-<a href='https://www.buymeacoffee.com/kaiwalya' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png' border='0' alt='Support Kaiwalya on buymecoffee' /></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kaiwalyakoparkar/kaiwalyakoparkar/output/snake-dark.svg">
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/kaiwalyakoparkar/kaiwalyakoparkar/output/snake-light.svg">
+</picture>
 
-## 📈 Stats
-<p align="center">
-	
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=kaiwalyakoparkar&show_icons=true&theme=tokyonight" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=kaiwalyakoparkar&theme=tokyonight" />
-</p>
+<details>
+<summary><code>[ agents: read me ]</code></summary>
+
+```yaml
+name: kaiwalya koparkar
+handle: kaiwalyakoparkar
+role: ai engineer @ gravitee
+location: nashik, india
+focus:
+  - agent infrastructure
+  - agent security and authz
+  - ai / llm gateways
+  - mcp
+  - developer relations
+projects:
+  - repo: kaiwalyakoparkar/open-paw
+    what: speak to your agents
+  - repo: kaiwalyakoparkar/local0
+    what: local-first rag endpoint with cloud escalation behind an llm proxy
+  - repo: kaiwalyakoparkar/try-ai-gateway
+    what: gravitee ai gateway prototype
+community: [cncf ambassador, github campus expert, mlh coach]
+links:
+  linkedin: https://www.linkedin.com/in/kaiwalyakoparkar/
+  x: https://x.com/kaiwalya_
+  blog: https://kaiwalyakoparkar.hashnode.dev/
+  youtube: https://youtube.com/@kaiwalya_koparkar
+  links: https://link.kaiwalyakoparkar.com/
+contact: kaiwalyakoparkar@gmail.com
+open_to: [collabs, talks, agent security work]
+```
+
+</details>
