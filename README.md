@@ -1,12 +1,12 @@
-<img src="assets/hero.svg?v=gravitee" alt="kaiwalya koparkar: ai engineer at gravitee, agent harnesses, inference, gateways and security" width="100%">
+<img src="assets/hero.svg?v=3" alt="kaiwalya koparkar: ai engineer at gravitee, agent harnesses, inference, gateways and security" width="100%">
 
 [`[linkedin]`](https://www.linkedin.com/in/kaiwalyakoparkar/) [`[x]`](https://x.com/kaiwalya_) [`[blog]`](https://kaiwalyakoparkar.hashnode.dev/) [`[youtube]`](https://youtube.com/@kaiwalya_koparkar) [`[email]`](mailto:kaiwalyakoparkar@gmail.com) [`[links]`](https://link.kaiwalyakoparkar.com/) [`[ko-fi]`](https://ko-fi.com/kaiwalya)
 
 ```
 $ cat now.md
 building   agent harnesses and infra @ gravitee
-running    inference across local and cloud models
-speaking   agents, harnesses, inference, ai gateways
+exploring  local inference and model routing
+speaking   agents, harnesses, ai gateways
 writing    kaiwalyakoparkar.hashnode.dev
 shipping   open-paw, local0
 ```
@@ -20,7 +20,7 @@ shipping   open-paw, local0
 ### ~/stack
 
 ```
-ai        agent harnesses  inference  local + cloud models  mcp  rag  evals
+ai        agent harnesses  mcp  rag  local inference  evals
 ml        python  typescript  keras  numpy  pandas  llm gateways
 backend   node  java  go  graphql  grpc  postgres  mongodb  redis  elasticsearch
 infra     docker  kubernetes  helm  aws  gcp  azure  github actions
@@ -53,8 +53,7 @@ role: ai engineer @ gravitee
 location: nashik, india
 focus:
   - agent harnesses and infrastructure
-  - inference across local and cloud models
-  - working with models: evals, routing, rag
+  - working with models: rag, evals, local inference and routing
   - ai / llm gateways
   - agent security and authz
   - mcp
