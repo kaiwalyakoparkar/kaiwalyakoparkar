@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" alt="kaiwalya koparkar: ai engineer at gravitee, agent harnesses, inference, gateways and security" width="100%">
+<img src="assets/hero.svg?v=gravitee" alt="kaiwalya koparkar: ai engineer at gravitee, agent harnesses, inference, gateways and security" width="100%">
 
 [`[linkedin]`](https://www.linkedin.com/in/kaiwalyakoparkar/) [`[x]`](https://x.com/kaiwalya_) [`[blog]`](https://kaiwalyakoparkar.hashnode.dev/) [`[youtube]`](https://youtube.com/@kaiwalya_koparkar) [`[email]`](mailto:kaiwalyakoparkar@gmail.com) [`[links]`](https://link.kaiwalyakoparkar.com/) [`[ko-fi]`](https://ko-fi.com/kaiwalya)
 
@@ -39,8 +39,8 @@ observe   grafana  influxdb  signoz  fluentd
 ### ~/contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kaiwalyakoparkar/kaiwalyakoparkar/output/snake-dark.svg">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/kaiwalyakoparkar/kaiwalyakoparkar/output/snake-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kaiwalyakoparkar/kaiwalyakoparkar/output/snake-dark.svg?v=gravitee">
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/kaiwalyakoparkar/kaiwalyakoparkar/output/snake-light.svg?v=gravitee">
 </picture>
 
 <details>
