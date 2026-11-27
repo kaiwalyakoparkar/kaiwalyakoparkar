@@ -27,7 +27,11 @@ observe   grafana  influxdb  signoz  fluentd
 
 ### ~/blog --latest
 
-<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:START -->- [`Getting started with Observability using SigNoz 🔭`](https://blogs.kaiwalyakoparkar.com/getting-started-with-observability-using-signoz)
+- [`Building pod-logger from scratch`](https://blogs.kaiwalyakoparkar.com/podlogger)
+- [`How I cleared my Kubernetes and Cloud Native Associate &lpar;KCNA&rpar; exam in first attempt.`](https://blogs.kaiwalyakoparkar.com/what-is-kcna)
+- [`Application Logging with FluentD`](https://blogs.kaiwalyakoparkar.com/introduction-to-fluentd)
+- [`Dark Side of DevRel: Moving beyond the sterotypes`](https://blogs.kaiwalyakoparkar.com/dark-side-of-devrel)
 <!-- BLOG-POST-LIST:END -->
 
 ### ~/contributions
