@@ -17,5 +17,6 @@ jobs:
         with:
           feed_list: "https://kaiwalyakoparkar.hashnode.dev/rss.xml"
           max_post_count: 5
-          template: "- [`$title`]($url)$newline"
+          template: "$newline- [$title]($url)"
+          disable_html_encoding: true
           commit_message: "chore: update latest blog posts"
