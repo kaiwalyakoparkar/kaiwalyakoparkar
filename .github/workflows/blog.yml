@@ -13,6 +13,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: gravitee.io ai posts
+        run: python3 .github/scripts/gravitee_ai_posts.py README.md
+
+      - name: commit gravitee posts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "chore: update gravitee ai posts" && git push || echo "no change"
+
       - uses: gautamkrishnar/blog-post-workflow@v1
         with:
           feed_list: "https://kaiwalyakoparkar.hashnode.dev/rss.xml"

@@ -29,6 +29,18 @@ observe   grafana  influxdb  signoz  fluentd
 
 ### ~/blog --latest
 
+`@gravitee` ai
+
+<!-- GRAVITEE-AI:START -->
+- [OpenAI Frontier Security: Governance for Agent Execution](https://www.gravitee.io/blog/openai-frontier-security-governance-and-agent-execution)
+- [AI Guardrails Belong in the Path, Not in the Prompt](https://www.gravitee.io/blog/2026/ai-guardrails-belong-in-the-path-not-in-the-prompt)
+- [Certification Is the Starting Line: Continuous Compliance for AI Agents](https://www.gravitee.io/blog/2026/certification-is-the-starting-line-continuous-compliance-for-ai-agents)
+- [Agent FinOps: Know What Every Agent Costs and What It Earns](https://www.gravitee.io/blog/2026/agent-finops-know-what-every-agent-costs-and-what-it-earns)
+- [AI Integration Management: Why Do Agents Need AI Gateways?](https://www.gravitee.io/blog/2026/ai-integration-management-why-do-agents-need-ai-gateways)
+<!-- GRAVITEE-AI:END -->
+
+`@hashnode` personal
+
 <!-- BLOG-POST-LIST:START -->
 - [Getting started with Observability using SigNoz 🔭](https://blogs.kaiwalyakoparkar.com/getting-started-with-observability-using-signoz)
 - [Building pod-logger from scratch](https://blogs.kaiwalyakoparkar.com/podlogger)
