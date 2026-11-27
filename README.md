@@ -1,11 +1,11 @@
-<img src="assets/hero.svg?v=3" alt="kaiwalya koparkar: ai engineer at gravitee, agent harnesses, inference, gateways and security" width="100%">
+<img src="assets/hero.svg?v=4" alt="kaiwalya koparkar: ai engineer at gravitee, agent harnesses, inference, gateways and security" width="100%">
 
 [`[linkedin]`](https://www.linkedin.com/in/kaiwalyakoparkar/) [`[x]`](https://x.com/kaiwalya_) [`[blog]`](https://kaiwalyakoparkar.hashnode.dev/) [`[youtube]`](https://youtube.com/@kaiwalya_koparkar) [`[email]`](mailto:kaiwalyakoparkar@gmail.com) [`[links]`](https://link.kaiwalyakoparkar.com/) [`[ko-fi]`](https://ko-fi.com/kaiwalya)
 
 ```
 $ cat now.md
 building   agent harnesses and infra @ gravitee
-exploring  local inference and model routing
+routing    models local first, cloud on escalation
 speaking   agents, harnesses, ai gateways
 writing    kaiwalyakoparkar.hashnode.dev
 shipping   open-paw, local0
@@ -29,17 +29,17 @@ observe   grafana  influxdb  signoz  fluentd
 
 ### ~/blog --latest
 
-`@gravitee` ai
+`@gravitee`
 
 <!-- GRAVITEE-AI:START -->
-- [OpenAI Frontier Security: Governance for Agent Execution](https://www.gravitee.io/blog/openai-frontier-security-governance-and-agent-execution)
-- [AI Guardrails Belong in the Path, Not in the Prompt](https://www.gravitee.io/blog/2026/ai-guardrails-belong-in-the-path-not-in-the-prompt)
-- [Certification Is the Starting Line: Continuous Compliance for AI Agents](https://www.gravitee.io/blog/2026/certification-is-the-starting-line-continuous-compliance-for-ai-agents)
-- [Agent FinOps: Know What Every Agent Costs and What It Earns](https://www.gravitee.io/blog/2026/agent-finops-know-what-every-agent-costs-and-what-it-earns)
-- [AI Integration Management: Why Do Agents Need AI Gateways?](https://www.gravitee.io/blog/2026/ai-integration-management-why-do-agents-need-ai-gateways)
+- [How Composite MCP Servers Cut Agent Token Burn by 67%](https://www.gravitee.io/blog/the-cheapest-token-is-the-one-you-never-send)
+- [Agent Tracing: Full Visibility Into Every AI Agent](https://www.gravitee.io/blog/agent-tracing-ai-agent-observability)
+- [Edge Management and Edge Daemon: Making Shadow AI Visible Before It Costs You](https://www.gravitee.io/blog/edge-management-edge-daemon-shadow-ai)
+- [When Agents Ask for Too Much: Elicitation Is the Governance Problem Nobody Is Looking At](https://www.gravitee.io/blog/when-agents-ask-for-too-much-elicitation-is-the-governance-problem-nobody-is-looking-at)
+- [Agents Have a Control Problem, and the Gateway Is Where You Solve It](https://www.gravitee.io/blog/agents-have-a-control-problem-and-the-gateway-is-where-you-solve-it)
 <!-- GRAVITEE-AI:END -->
 
-`@hashnode` personal
+`@hashnode`
 
 <!-- BLOG-POST-LIST:START -->
 - [Getting started with Observability using SigNoz 🔭](https://blogs.kaiwalyakoparkar.com/getting-started-with-observability-using-signoz)
